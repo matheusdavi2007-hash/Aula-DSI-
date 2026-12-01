@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+<title id="title">Emblema Grand Line</title>
+<desc id="desc">Caveira pirata vetorial com chapéu de palha sobre fundo azul e vermelho.</desc>
+<defs>
+  <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18202a"/><stop offset="1" stop-color="#52677c"/></linearGradient>
+  <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset="1" stop-color="#e9a84d"/></linearGradient>
+</defs>
+<rect width="420" height="420" rx="28" fill="url(#sea)"/>
+<circle cx="210" cy="220" r="155" fill="none" stroke="#f3c75e" stroke-opacity=".7" stroke-width="3"/>
+<path d="M92 304 328 116M92 116l236 188" stroke="#fff" stroke-opacity=".2" stroke-width="22" stroke-linecap="round"/>
+<path d="M135 262c0-72 34-120 75-120s75 48 75 120c0 34-28 65-75 65s-75-31-75-65Z" fill="#fff3d4"/>
+<path d="M145 208c20-36 42-54 65-54s45 18 65 54l-14 20h-102Z" fill="#c74434"/>
+<path d="M115 204c32-36 158-36 190 0-34 20-156 20-190 0Z" fill="url(#hat)" stroke="#a56e35" stroke-width="5"/>
+<path d="M174 255 198 264 183 284ZM246 255 222 264 237 284Z" fill="#18202a"/>
+<path d="M198 302h24l-12 20Z" fill="#18202a"/>
+<path d="M120 350 300 350M145 330 275 370" stroke="#f3c75e" stroke-width="10" stroke-linecap="round"/>
+</svg>
